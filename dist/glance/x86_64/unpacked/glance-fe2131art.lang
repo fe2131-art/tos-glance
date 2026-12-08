@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Glance TOS 7 Docker application.
+# File name MUST be: glance.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# fe2131-art is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance 是为 TerraMaster NAS 打造的开源自托管仪表板：将订阅源、书签、天气、日历和其他小部件放在一个快速页面上，通过单个 YAML 配置文件进行配置。基于 Glance 官方容器镜像打包（AGPL-3.0 许可证），单个容器即是完整安装，无需外部数据库。首次启动时，示例 glance.yml 会创建在 TOS 数据文件夹中；编辑该文件即可添加您的页面和小部件（部分小部件会从互联网获取数据），保持其中的服务器端口为 8080，并将文件夹与 NAS 的其他数据一起备份并妥善保管，因为它可能包含小部件令牌。默认未配置登录，也没有预置账户或默认密码：任何能访问该端口的人都可以查看仪表板，因此请仅在可信局域网中使用，不要暴露到局域网之外；如需登录，可在 glance.yml 中自行启用 Glance 的可选登录。"
+
+[zh-hk]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance 是為 TerraMaster NAS 打造的開源自託管儀表板：將訂閱源、書籤、天氣、日曆和其他小工具放在一個快速頁面上，透過單個 YAML 設定檔進行設定。基於 Glance 官方容器映像打包（AGPL-3.0 授權），單個容器即是完整安裝，無需外部資料庫。首次啟動時，範例 glance.yml 會建立在 TOS 資料資料夾中；編輯該檔案即可新增您的頁面和小工具（部分小工具會從網際網路取得資料），保持其中的伺服器連接埠為 8080，並將資料夾與 NAS 的其他資料一起備份並妥善保管，因為它可能包含小工具權杖。預設未設定登入，也沒有預置帳戶或預設密碼：任何能存取該連接埠的人都可以查看儀表板，因此請僅在可信區域網路中使用，不要暴露到區域網路之外；如需登入，可在 glance.yml 中自行啟用 Glance 的可選登入。"
+
+[en-us]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance is an open-source self-hosted dashboard for your TerraMaster NAS: feeds, bookmarks, weather, calendar and other widgets on one fast page, configured from a single YAML file. Packaged from the official Glance container image (AGPL-3.0 license), a single container is a complete installation with no external database needed. On first start an example glance.yml is created in the TOS data folder; edit that file to add your pages and widgets (some widgets fetch data from the internet), keep its server port at 8080, and back the folder up with the rest of your NAS data and keep it private, as it can contain widget tokens. No login is configured by default and there is no pre-created account or default password: anyone who can reach the port can view the dashboard, so use it only on a trusted LAN and do not expose it beyond the LAN; Glance's optional login can be enabled in glance.yml if you want one."
+
+[ko-kr]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance는 TerraMaster NAS를 위한 오픈소스 셀프호스팅 대시보드입니다. 피드, 북마크, 날씨, 달력 및 기타 위젯을 하나의 빠른 페이지에 모아 두고 단일 YAML 파일로 구성합니다. Glance 공식 컨테이너 이미지(AGPL-3.0 라이선스)로 패키징되었으며 단일 컨테이너가 완전한 설치이고 외부 데이터베이스가 필요 없습니다. 처음 시작하면 예제 glance.yml이 TOS 데이터 폴더에 생성됩니다. 그 파일을 편집해 페이지와 위젯을 추가하고(일부 위젯은 인터넷에서 데이터를 가져옵니다), 서버 포트는 8080으로 유지하며, 위젯 토큰이 들어 있을 수 있으므로 폴더를 NAS의 나머지 데이터와 함께 백업하고 비공개로 유지하세요. 기본적으로 로그인이 구성되어 있지 않고 미리 만든 계정이나 기본 비밀번호가 없습니다. 포트에 접근할 수 있는 누구나 대시보드를 볼 수 있으므로 신뢰할 수 있는 LAN에서만 사용하고 LAN 밖에 노출하지 마세요. 원하면 glance.yml에서 Glance의 선택적 로그인을 활성화할 수 있습니다."
+
+[ja-jp]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance は TerraMaster NAS のためのオープンソースのセルフホスト型ダッシュボードです。フィード、ブックマーク、天気、カレンダーなどのウィジェットを1つの高速なページにまとめ、単一の YAML ファイルで設定できます。Glance 公式コンテナイメージ（AGPL-3.0 ライセンス）でパッケージングされ、単一コンテナで完結し、外部データベースは不要です。初回起動時にサンプルの glance.yml が TOS データフォルダに作成されます。そのファイルを編集してページやウィジェットを追加し（一部のウィジェットはインターネットからデータを取得します）、サーバーポートは 8080 のままにし、ウィジェット用トークンを含む場合があるため、フォルダは NAS の他のデータと一緒にバックアップし、非公開に保ってください。既定ではログインは設定されておらず、事前作成アカウントや既定パスワードはありません。ポートに到達できる人は誰でもダッシュボードを閲覧できるため、信頼できる LAN 内でのみ使用し、LAN の外に公開しないでください。必要であれば glance.yml で Glance の任意のログインを有効化できます。"
+
+[de-de]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance ist ein quelloffenes, selbst gehostetes Dashboard für Ihr TerraMaster NAS: Feeds, Lesezeichen, Wetter, Kalender und andere Widgets auf einer schnellen Seite, konfiguriert über eine einzige YAML-Datei. Gepackt aus dem offiziellen Glance-Container-Image (AGPL-3.0-Lizenz), ist ein einzelner Container eine vollständige Installation ohne externe Datenbank. Beim ersten Start wird eine Beispiel-glance.yml im TOS-Datenordner erstellt; bearbeiten Sie diese Datei, um Ihre Seiten und Widgets hinzuzufügen (einige Widgets holen Daten aus dem Internet), lassen Sie den Serverport bei 8080 und sichern Sie den Ordner mit den übrigen NAS-Daten und halten Sie ihn privat, da er Widget-Token enthalten kann. Standardmäßig ist keine Anmeldung konfiguriert, und es gibt kein vorkonfiguriertes Konto oder Standardpasswort: Jeder, der den Port erreichen kann, kann das Dashboard sehen. Verwenden Sie es daher nur in einem vertrauenswürdigen LAN und geben Sie es nicht außerhalb des LAN frei; die optionale Anmeldung von Glance kann bei Bedarf in der glance.yml aktiviert werden."
+
+[fr-fr]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance est un tableau de bord auto-hébergé open source pour votre NAS TerraMaster : flux, favoris, météo, calendrier et autres widgets sur une page rapide, configurée depuis un seul fichier YAML. Empaqueté à partir de l'image de conteneur officielle de Glance (licence AGPL-3.0), un seul conteneur constitue une installation complète, sans base de données externe. Au premier démarrage, un exemple de glance.yml est créé dans le dossier de données TOS ; modifiez ce fichier pour ajouter vos pages et widgets (certains widgets récupèrent des données sur Internet), gardez son port serveur à 8080, et sauvegardez le dossier avec le reste de vos données NAS en le gardant privé, car il peut contenir des jetons de widgets. Aucune connexion n'est configurée par défaut et il n'y a ni compte pré-créé ni mot de passe par défaut : toute personne pouvant atteindre le port peut voir le tableau de bord. Utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez pas au-delà du réseau local ; la connexion optionnelle de Glance peut être activée dans glance.yml si vous le souhaitez."
+
+[it-it]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance è una dashboard self-hosted open source per il tuo NAS TerraMaster: feed, segnalibri, meteo, calendario e altri widget su una pagina veloce, configurata da un singolo file YAML. Confezionato dall'immagine container ufficiale di Glance (licenza AGPL-3.0), un singolo container è un'installazione completa senza database esterno. Al primo avvio un glance.yml di esempio viene creato nella cartella dati TOS; modifica quel file per aggiungere le tue pagine e i tuoi widget (alcuni widget recuperano dati da Internet), mantieni la sua porta server a 8080, ed esegui il backup della cartella con il resto dei dati del NAS mantenendola privata, poiché può contenere token dei widget. Per impostazione predefinita non è configurato alcun login e non ci sono account pre-creati né password predefinite: chiunque possa raggiungere la porta può vedere la dashboard, quindi usala solo su una LAN fidata e non esporla oltre la LAN; il login opzionale di Glance può essere attivato in glance.yml se lo desideri."
+
+[es-es]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance es un panel autoalojado de código abierto para tu NAS TerraMaster: fuentes, marcadores, tiempo, calendario y otros widgets en una página rápida, configurada desde un único archivo YAML. Empaquetado desde la imagen de contenedor oficial de Glance (licencia AGPL-3.0), un solo contenedor es una instalación completa sin necesidad de base de datos externa. En el primer arranque se crea un glance.yml de ejemplo en la carpeta de datos de TOS; edita ese archivo para añadir tus páginas y widgets (algunos widgets obtienen datos de Internet), mantén su puerto de servidor en 8080, y haz copia de seguridad de la carpeta con el resto de tus datos del NAS y mantenla privada, ya que puede contener tokens de widgets. Por defecto no hay inicio de sesión configurado y no hay cuenta precreada ni contraseña predeterminada: cualquiera que pueda llegar al puerto puede ver el panel, así que úsalo solo en una LAN de confianza y no lo expongas fuera de la LAN; el inicio de sesión opcional de Glance puede activarse en glance.yml si lo deseas."
+
+[hu-hu]
+name = "Glance"
+auth = "fe2131-art"
+descript = "A Glance egy nyílt forráskódú, saját üzemeltetésű irányítópult a TerraMaster NAS-hoz: hírcsatornák, könyvjelzők, időjárás, naptár és más widgetek egy gyors oldalon, egyetlen YAML-fájlból konfigurálva. A hivatalos Glance konténerképből csomagolva (AGPL-3.0-licenc) egyetlen konténer teljes telepítést ad, külső adatbázis nélkül. Az első indításkor egy minta glance.yml jön létre a TOS adatmappában; szerkessze ezt a fájlt az oldalak és widgetek hozzáadásához (egyes widgetek az internetről kérnek le adatokat), tartsa a szerverportot 8080-on, és készítsen biztonsági másolatot a mappáról a NAS többi adatával együtt, tartsa privátként, mivel widget-tokeneket tartalmazhat. Alapértelmezés szerint nincs bejelentkezés konfigurálva, és nincs előre létrehozott fiók vagy alapértelmezett jelszó: bárki, aki eléri a portot, láthatja az irányítópultot, ezért csak megbízható LAN-on használja, és ne tegye elérhetővé a LAN-on kívül; a Glance opcionális bejelentkezése igény esetén engedélyezhető a glance.yml fájlban."
+
+[pl-pl]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance to otwartoźródłowy, samodzielnie hostowany pulpit dla Twojego NAS TerraMaster: kanały, zakładki, pogoda, kalendarz i inne widżety na jednej szybkiej stronie, konfigurowanej z jednego pliku YAML. Spakowany z oficjalnego obrazu kontenera Glance (licencja AGPL-3.0), pojedynczy kontener to kompletna instalacja bez zewnętrznej bazy danych. Przy pierwszym uruchomieniu przykładowy glance.yml jest tworzony w folderze danych TOS; edytuj ten plik, aby dodać swoje strony i widżety (niektóre widżety pobierają dane z internetu), pozostaw port serwera 8080 i wykonaj kopię zapasową folderu wraz z resztą danych NAS, zachowując go jako prywatny, ponieważ może zawierać tokeny widżetów. Domyślnie nie skonfigurowano logowania i nie ma wstępnie utworzonego konta ani domyślnego hasła: każdy, kto może dotrzeć do portu, może zobaczyć pulpit, więc używaj go tylko w zaufanej sieci LAN i nie wystawiaj go poza LAN; opcjonalne logowanie Glance można włączyć w glance.yml, jeśli chcesz."
+
+[tr-tr]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance, TerraMaster NAS'ınız için açık kaynaklı, kendi kendine barındırılan bir paneldir: akışlar, yer imleri, hava durumu, takvim ve diğer widget'lar tek bir YAML dosyasından yapılandırılan hızlı bir sayfada. Resmi Glance kapsayıcı görüntüsünden paketlenmiştir (AGPL-3.0 lisansı); tek kapsayıcı, harici veritabanı gerekmeden eksiksiz bir kurulumdur. İlk başlatmada TOS veri klasöründe örnek bir glance.yml oluşturulur; sayfalarınızı ve widget'larınızı eklemek için bu dosyayı düzenleyin (bazı widget'lar internetten veri alır), sunucu bağlantı noktasını 8080'de tutun ve widget belirteçleri içerebileceğinden klasörü NAS verilerinizin geri kalanıyla birlikte yedekleyip gizli tutun. Varsayılan olarak oturum açma yapılandırılmamıştır ve önceden oluşturulmuş hesap veya varsayılan parola yoktur: bağlantı noktasına ulaşabilen herkes paneli görebilir, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve LAN dışına açmayın; isterseniz Glance'ın isteğe bağlı oturum açması glance.yml içinde etkinleştirilebilir."
+
+[ru-ru]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance — это самостоятельно размещаемая панель с открытым исходным кодом для вашего NAS TerraMaster: ленты, закладки, погода, календарь и другие виджеты на одной быстрой странице, настраиваемой из одного YAML-файла. Упаковано из официального образа контейнера Glance (лицензия AGPL-3.0); один контейнер — это полная установка без внешней базы данных. При первом запуске в папке данных TOS создаётся пример glance.yml; отредактируйте этот файл, чтобы добавить свои страницы и виджеты (некоторые виджеты получают данные из интернета), оставьте порт сервера 8080 и делайте резервную копию папки вместе с остальными данными NAS и храните её приватно, так как она может содержать токены виджетов. По умолчанию вход не настроен, и нет заранее созданной учётной записи или пароля по умолчанию: любой, кто может достичь порта, может видеть панель, поэтому используйте её только в доверенной локальной сети и не открывайте за её пределы; необязательный вход Glance можно включить в glance.yml, если хотите."
+
+[pt-pt]
+name = "Glance"
+auth = "fe2131-art"
+descript = "O Glance é um painel autoalojado de código aberto para o seu NAS TerraMaster: feeds, marcadores, meteorologia, calendário e outros widgets numa página rápida, configurada a partir de um único ficheiro YAML. Empacotado a partir da imagem de contentor oficial do Glance (licença AGPL-3.0), um único contentor é uma instalação completa sem necessidade de base de dados externa. No primeiro arranque, um glance.yml de exemplo é criado na pasta de dados TOS; edite esse ficheiro para adicionar as suas páginas e widgets (alguns widgets obtêm dados da Internet), mantenha a porta do servidor em 8080 e faça cópia de segurança da pasta com o resto dos dados do NAS, mantendo-a privada, pois pode conter tokens de widgets. Por predefinição não há início de sessão configurado e não há conta pré-criada nem palavra-passe predefinida: qualquer pessoa que consiga alcançar a porta pode ver o painel, por isso use-o apenas numa LAN de confiança e não o exponha fora da LAN; o início de sessão opcional do Glance pode ser ativado no glance.yml, se quiser."
+
+[cs-cz]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance je samohostovaný dashboard s otevřeným zdrojovým kódem pro váš NAS TerraMaster: kanály, záložky, počasí, kalendář a další widgety na jedné rychlé stránce, konfigurované z jednoho souboru YAML. Zabalen z oficiálního kontejnerového obrazu Glance (licence AGPL-3.0) je jeden kontejner kompletní instalací bez externí databáze. Při prvním spuštění se v datové složce TOS vytvoří ukázkový glance.yml; upravte tento soubor a přidejte své stránky a widgety (některé widgety získávají data z internetu), ponechte port serveru 8080 a složku zálohujte se zbytkem dat NAS a udržujte ji soukromou, protože může obsahovat tokeny widgetů. Ve výchozím nastavení není nakonfigurováno přihlášení a neexistuje předem vytvořený účet ani výchozí heslo: každý, kdo dosáhne na port, může vidět dashboard, proto jej používejte pouze v důvěryhodné síti LAN a nevystavujte jej mimo LAN; volitelné přihlášení Glance lze v případě potřeby povolit v glance.yml."
+
+[da-dk]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance er et selvhostet open source-dashboard til din TerraMaster NAS: feeds, bogmærker, vejr, kalender og andre widgets på én hurtig side, konfigureret fra en enkelt YAML-fil. Pakket fra det officielle Glance-containerimage (AGPL-3.0-licens) er en enkelt container en komplet installation uden ekstern database. Ved første start oprettes en eksempel-glance.yml i TOS-data-mappen; rediger den fil for at tilføje dine sider og widgets (nogle widgets henter data fra internettet), behold serverporten på 8080, og sikkerhedskopier mappen sammen med resten af dine NAS-data og hold den privat, da den kan indeholde widget-tokens. Som standard er der ikke konfigureret login, og der er ingen forudoprettet konto eller standardadgangskode: Enhver, der kan nå porten, kan se dashboardet, så brug det kun på et betroet LAN, og udsæt det ikke uden for LAN'et; Glances valgfrie login kan aktiveres i glance.yml, hvis du ønsker det."
+
+[nl-nl]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance is een zelfgehost open-source dashboard voor uw TerraMaster NAS: feeds, bladwijzers, weer, kalender en andere widgets op één snelle pagina, geconfigureerd vanuit één YAML-bestand. Verpakt vanuit de officiële Glance-containerimage (AGPL-3.0-licentie) is één container een complete installatie zonder externe database. Bij de eerste start wordt een voorbeeld-glance.yml aangemaakt in de TOS-datamap; bewerk dat bestand om uw pagina's en widgets toe te voegen (sommige widgets halen gegevens van internet), houd de serverpoort op 8080, en maak een back-up van de map met de rest van uw NAS-gegevens en houd deze privé, omdat deze widget-tokens kan bevatten. Standaard is er geen login geconfigureerd en er is geen vooraf aangemaakt account of standaardwachtwoord: iedereen die de poort kan bereiken, kan het dashboard zien, dus gebruik het alleen op een vertrouwd LAN en stel het niet bloot buiten het LAN; de optionele login van Glance kan desgewenst worden ingeschakeld in glance.yml."
+
+[nb-no]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance er et selvhostet dashbord med åpen kildekode for TerraMaster NAS-en din: feeds, bokmerker, vær, kalender og andre widgets på én rask side, konfigurert fra én YAML-fil. Pakket fra det offisielle Glance-containerbildet (AGPL-3.0-lisens) er én container en komplett installasjon uten ekstern database. Ved første oppstart opprettes en eksempel-glance.yml i TOS-datamappen; rediger den filen for å legge til sidene og widgetene dine (noen widgets henter data fra internett), behold serverporten på 8080, og sikkerhetskopier mappen sammen med resten av NAS-dataene og hold den privat, siden den kan inneholde widget-tokens. Som standard er ingen innlogging konfigurert, og det finnes ingen forhåndsopprettet konto eller standardpassord: Alle som kan nå porten, kan se dashbordet, så bruk det kun på et pålitelig LAN og ikke eksponer det utenfor LAN-et; Glances valgfrie innlogging kan aktiveres i glance.yml hvis du ønsker det."
+
+[sv-se]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance är en självhostad dashboard med öppen källkod för din TerraMaster NAS: feeds, bokmärken, väder, kalender och andra widgets på en snabb sida, konfigurerad från en enda YAML-fil. Paketerad från den officiella Glance-containerimagen (AGPL-3.0-licens) är en enda container en komplett installation utan extern databas. Vid första start skapas en exempel-glance.yml i TOS-datamappen; redigera den filen för att lägga till dina sidor och widgets (vissa widgets hämtar data från internet), behåll serverporten på 8080, och säkerhetskopiera mappen med resten av dina NAS-data och håll den privat, eftersom den kan innehålla widget-tokens. Som standard är ingen inloggning konfigurerad, och det finns inget förskapat konto eller standardlösenord: Alla som kan nå porten kan se dashboarden, så använd den endast på ett betrott LAN och exponera den inte utanför LAN:et; Glances valfria inloggning kan aktiveras i glance.yml om du vill."
+
+[el-gr]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Το Glance είναι ένας αυτοφιλοξενούμενος πίνακας ανοιχτού κώδικα για το TerraMaster NAS σας: ροές, σελιδοδείκτες, καιρός, ημερολόγιο και άλλα widgets σε μία γρήγορη σελίδα, διαμορφωμένη από ένα μόνο αρχείο YAML. Συσκευασμένο από την επίσημη εικόνα container του Glance (άδεια AGPL-3.0), ένα μόνο container είναι μια πλήρης εγκατάσταση χωρίς εξωτερική βάση δεδομένων. Στην πρώτη εκκίνηση ένα παράδειγμα glance.yml δημιουργείται στον φάκελο δεδομένων TOS· επεξεργαστείτε αυτό το αρχείο για να προσθέσετε τις σελίδες και τα widgets σας (ορισμένα widgets αντλούν δεδομένα από το διαδίκτυο), κρατήστε τη θύρα διακομιστή στο 8080 και δημιουργήστε αντίγραφο ασφαλείας του φακέλου μαζί με τα υπόλοιπα δεδομένα NAS, κρατώντας τον ιδιωτικό, καθώς μπορεί να περιέχει διακριτικά widgets. Από προεπιλογή δεν έχει διαμορφωθεί σύνδεση και δεν υπάρχει προκατασκευασμένος λογαριασμός ή προεπιλεγμένος κωδικός: όποιος μπορεί να φτάσει στη θύρα μπορεί να δει τον πίνακα, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε εκτός LAN· η προαιρετική σύνδεση του Glance μπορεί να ενεργοποιηθεί στο glance.yml αν το επιθυμείτε."
+
+[ro-ro]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance este un tablou de bord auto-găzduit, cu sursă deschisă, pentru NAS-ul dvs. TerraMaster: fluxuri, marcaje, vreme, calendar și alte widgeturi pe o pagină rapidă, configurată dintr-un singur fișier YAML. Ambalat din imaginea oficială de container Glance (licență AGPL-3.0), un singur container este o instalare completă fără bază de date externă. La prima pornire, un glance.yml exemplu este creat în folderul de date TOS; editați acel fișier pentru a adăuga paginile și widgeturile dvs. (unele widgeturi preiau date de pe internet), păstrați portul serverului la 8080 și faceți copie de rezervă folderului împreună cu restul datelor NAS și păstrați-l privat, deoarece poate conține tokenuri de widgeturi. Implicit nu este configurată nicio autentificare și nu există cont precreat sau parolă implicită: oricine poate ajunge la port poate vedea tabloul de bord, așa că folosiți-l doar într-un LAN de încredere și nu îl expuneți în afara LAN-ului; autentificarea opțională Glance poate fi activată în glance.yml, dacă doriți."
+
+[th-th]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance คือแดชบอร์ดโฮสต์เองแบบโอเพนซอร์สสำหรับ NAS TerraMaster ของคุณ: ฟีด บุ๊กมาร์ก สภาพอากาศ ปฏิทิน และวิดเจ็ตอื่น ๆ ในหน้าเดียวที่รวดเร็ว กำหนดค่าจากไฟล์ YAML ไฟล์เดียว บรรจุจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการของ Glance (สัญญาอนุญาต AGPL-3.0) คอนเทนเนอร์เดียวคือการติดตั้งที่สมบูรณ์โดยไม่ต้องใช้ฐานข้อมูลภายนอก เมื่อเริ่มครั้งแรก glance.yml ตัวอย่างจะถูกสร้างในโฟลเดอร์ข้อมูล TOS แก้ไขไฟล์นั้นเพื่อเพิ่มหน้าและวิดเจ็ตของคุณ (วิดเจ็ตบางตัวดึงข้อมูลจากอินเทอร์เน็ต) เก็บพอร์ตเซิร์ฟเวอร์ไว้ที่ 8080 และสำรองโฟลเดอร์พร้อมกับข้อมูล NAS ที่เหลือและเก็บไว้เป็นส่วนตัว เนื่องจากอาจมีโทเค็นวิดเจ็ต โดยค่าเริ่มต้นไม่ได้กำหนดการเข้าสู่ระบบ และไม่มีบัญชีที่สร้างไว้ล่วงหน้าหรือรหัสผ่านเริ่มต้น: ใครก็ตามที่เข้าถึงพอร์ตได้สามารถดูแดชบอร์ดได้ ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดเผยออกนอก LAN การเข้าสู่ระบบเสริมของ Glance สามารถเปิดใช้ใน glance.yml ได้หากต้องการ"
+
+[vi-vn]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance là bảng điều khiển tự lưu trữ mã nguồn mở cho NAS TerraMaster của bạn: nguồn cấp, dấu trang, thời tiết, lịch và các tiện ích khác trên một trang nhanh, được cấu hình từ một tệp YAML duy nhất. Được đóng gói từ hình ảnh container chính thức của Glance (giấy phép AGPL-3.0), một container duy nhất là bản cài đặt hoàn chỉnh mà không cần cơ sở dữ liệu bên ngoài. Khi khởi động lần đầu, một glance.yml mẫu được tạo trong thư mục dữ liệu TOS; hãy chỉnh sửa tệp đó để thêm các trang và tiện ích của bạn (một số tiện ích lấy dữ liệu từ internet), giữ cổng máy chủ ở 8080, và sao lưu thư mục cùng với phần còn lại của dữ liệu NAS và giữ riêng tư, vì nó có thể chứa mã thông báo tiện ích. Theo mặc định không có đăng nhập nào được cấu hình và không có tài khoản tạo sẵn hay mật khẩu mặc định: bất kỳ ai có thể truy cập cổng đều có thể xem bảng điều khiển, vì vậy chỉ sử dụng trên LAN đáng tin cậy và không để lộ ra ngoài LAN; đăng nhập tùy chọn của Glance có thể được bật trong glance.yml nếu bạn muốn."
+
+[id-id]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance adalah dasbor mandiri sumber terbuka untuk NAS TerraMaster Anda: umpan, marka, cuaca, kalender, dan widget lain dalam satu halaman cepat, dikonfigurasi dari satu berkas YAML. Dikemas dari image kontainer resmi Glance (lisensi AGPL-3.0), satu kontainer adalah instalasi lengkap tanpa basis data eksternal. Pada awal pertama, contoh glance.yml dibuat di folder data TOS; sunting berkas itu untuk menambahkan halaman dan widget Anda (beberapa widget mengambil data dari internet), pertahankan port servernya di 8080, dan cadangkan folder bersama sisa data NAS Anda dan jaga tetap pribadi, karena dapat berisi token widget. Secara bawaan tidak ada login yang dikonfigurasi dan tidak ada akun yang dibuat sebelumnya atau kata sandi bawaan: siapa pun yang dapat menjangkau port dapat melihat dasbor, jadi gunakan hanya di LAN tepercaya dan jangan mengeksposnya ke luar LAN; login opsional Glance dapat diaktifkan di glance.yml jika Anda mau."
+
+[ar-sa]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance هي لوحة معلومات مفتوحة المصدر ذاتية الاستضافة لجهاز TerraMaster NAS الخاص بك: خلاصات وإشارات مرجعية وطقس وتقويم وعناصر واجهة أخرى في صفحة سريعة واحدة، يتم تكوينها من ملف YAML واحد. معبأة من صورة الحاوية الرسمية لـ Glance (ترخيص AGPL-3.0)، حاوية واحدة هي تثبيت كامل دون الحاجة إلى قاعدة بيانات خارجية. عند البدء الأول يتم إنشاء glance.yml مثال في مجلد بيانات TOS؛ حرر هذا الملف لإضافة صفحاتك وعناصر الواجهة (بعض العناصر تجلب البيانات من الإنترنت)، وأبقِ منفذ الخادم على 8080، وانسخ المجلد احتياطيًا مع بقية بيانات NAS واحتفظ به خاصًا، لأنه قد يحتوي على رموز عناصر الواجهة. افتراضيًا لا يتم تكوين أي تسجيل دخول ولا يوجد حساب مُنشأ مسبقًا أو كلمة مرور افتراضية: يمكن لأي شخص يصل إلى المنفذ رؤية لوحة المعلومات، لذا استخدمها فقط على شبكة محلية موثوقة ولا تعرضها خارج الشبكة المحلية؛ يمكن تفعيل تسجيل الدخول الاختياري في Glance داخل glance.yml إذا رغبت."
+
+[he-il]
+name = "Glance"
+auth = "fe2131-art"
+descript = "Glance הוא לוח מחוונים בקוד פתוח באירוח עצמי עבור ה-TerraMaster NAS שלך: הזנות, סימניות, מזג אוויר, לוח שנה ויישומונים אחרים בעמוד מהיר אחד, המוגדר מקובץ YAML יחיד. ארוז מתמונת המכולה הרשמית של Glance (רישיון AGPL-3.0), מכולה אחת היא התקנה מלאה ללא צורך במסד נתונים חיצוני. בהפעלה הראשונה נוצר glance.yml לדוגמה בתיקיית הנתונים של TOS; ערוך קובץ זה כדי להוסיף את העמודים והיישומונים שלך (חלק מהיישומונים מביאים נתונים מהאינטרנט), שמור על יציאת השרת ב-8080, וגבה את התיקייה עם שאר נתוני ה-NAS ושמור אותה פרטית, מכיוון שהיא עשויה להכיל אסימוני יישומונים. כברירת מחדל לא מוגדרת כניסה ואין חשבון שנוצר מראש או סיסמת ברירת מחדל: כל מי שיכול להגיע ליציאה יכול לראות את לוח המחוונים, לכן השתמש בו רק ברשת מקומית מהימנה ואל תחשוף אותו מחוץ לרשת המקומית; ניתן להפעיל את הכניסה האופציונלית של Glance ב-glance.yml אם תרצה."

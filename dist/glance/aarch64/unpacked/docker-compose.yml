@@ -1,0 +1,111 @@
+version: "3.8"
+
+services:
+  glance-fe2131art:
+    # Official Glance image, latest stable release
+    # v0.8.8 (image tag v0.8.8; a self-hosted dashboard
+    # of feeds, bookmarks and widgets configured from a
+    # single YAML file, AGPL-3.0, port 8080). This is
+    # the image the Glance project itself publishes on
+    # Docker Hub as glanceapp/glance (its release
+    # workflow logs in to Docker Hub and GoReleaser
+    # pushes glanceapp/glance:<tag> for
+    # amd64/arm64/armv7).
+    image: glanceapp/glance:v0.8.8
+    container_name: glance-fe2131art
+    hostname: glance
+    restart: unless-stopped
+    volumes:
+      # Official layout: the configuration directory is
+      # bind-mounted on /app/config and Glance reads
+      # /app/config/glance.yml. Upstream ships no config
+      # inside the image (the compose template provides
+      # one), so the entrypoint below creates a minimal
+      # example glance.yml in this folder on first start
+      # if none exists yet; edit glance.yml in the TOS
+      # data folder to add your pages and widgets, and
+      # keep its server port at 8080. Back the folder up
+      # with the rest of the NAS data and keep it
+      # private: glance.yml can contain widget tokens
+      # and, if you enable Glance's optional login, a
+      # secret key and password hashes.
+      - /Volume1/DockerAppData/glance-fe2131art/data:/app/config
+    # Web interface (Glance listens on port 8080 inside
+    # the container by default).
+    ports:
+      - "18139:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The image Entrypoint is
+    # ["/app/glance", "--config", "/app/config/glance.yml"]
+    # and the image contains no glance.yml, so an empty
+    # data folder would not start. This entrypoint only
+    # seeds a minimal example glance.yml when none
+    # exists yet, then execs the stock binary with the
+    # stock arguments. It never overwrites an existing
+    # glance.yml. No user: override — the image runs as
+    # root as upstream ships it (no USER in the image).
+    # No external database is needed: Glance is a single
+    # binary configured from the one glance.yml file.
+    # No login is configured by default and no account,
+    # default password or fixed secret is packaged:
+    # anyone who can reach the port can view the
+    # dashboard, so the .lang says to use it only on a
+    # trusted LAN and not expose it beyond the LAN, in
+    # all 26 languages. Glance's optional login can be
+    # enabled in glance.yml with a secret key and
+    # password hashes the user generates themselves.
+    # No docker.sock is mounted, so the Docker-container
+    # widget is not preconfigured.
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        if [ ! -f /app/config/glance.yml ]; then
+          cat > /app/config/glance.yml <<'EOF'
+        # Glance configuration. Edit this file in the TOS
+        # data folder to add your pages and widgets; it
+        # reloads automatically. Keep the server port at
+        # 8080 (the TOS package publishes it). See
+        # https://github.com/glanceapp/glance/blob/v0.8.8/docs/configuration.md
+        server:
+          port: 8080
+        pages:
+          - name: Home
+            columns:
+              - size: small
+                widgets:
+                  - type: clock
+                    hour-format: 24h
+                  - type: calendar
+                    first-day-of-week: monday
+              - size: full
+                widgets:
+                  - type: search
+                    search-engine: duckduckgo
+                  - type: bookmarks
+                    groups:
+                      - title: Example links
+                        links:
+                          - title: Wikipedia
+                            url: https://www.wikipedia.org/
+                          - title: GitHub
+                            url: https://github.com/
+        EOF
+        fi
+        exec /app/glance --config /app/config/glance.yml
+    healthcheck:
+      # The image ships no HEALTHCHECK; busybox wget is
+      # in the alpine base. Probe / on loopback with
+      # proxy variables unset so they cannot divert it.
+      # -Y off also disables proxy use.
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY wget --no-verbose -Y off --tries=1 --spider http://127.0.0.1:8080/ || exit 1"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+x-app-meta:
+  web:
+    port: 18139
+    protocol: http
