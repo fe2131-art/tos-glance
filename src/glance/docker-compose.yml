@@ -13,22 +13,24 @@ services:
     # amd64/arm64/armv7).
     image: glanceapp/glance:v0.8.8
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     hostname: glance
     restart: unless-stopped
+    # Official layout: the configuration directory is
+    # bind-mounted on /app/config and Glance reads
+    # /app/config/glance.yml. Upstream ships no config
+    # inside the image (the compose template provides
+    # one), so the entrypoint below creates a minimal
+    # example glance.yml in this folder on first start
+    # if none exists yet; edit glance.yml in the TOS
+    # data folder to add your pages and widgets, and
+    # keep its server port at 8080. Back the folder up
+    # with the rest of the NAS data and keep it
+    # private: glance.yml can contain widget tokens
+    # and, if you enable Glance's optional login, a
+    # secret key and password hashes.
     volumes:
-      # Official layout: the configuration directory is
-      # bind-mounted on /app/config and Glance reads
-      # /app/config/glance.yml. Upstream ships no config
-      # inside the image (the compose template provides
-      # one), so the entrypoint below creates a minimal
-      # example glance.yml in this folder on first start
-      # if none exists yet; edit glance.yml in the TOS
-      # data folder to add your pages and widgets, and
-      # keep its server port at 8080. Back the folder up
-      # with the rest of the NAS data and keep it
-      # private: glance.yml can contain widget tokens
-      # and, if you enable Glance's optional login, a
-      # secret key and password hashes.
       - /Volume1/DockerAppData/__APP_ID__/data:/app/config
     # Web interface (Glance listens on port 8080 inside
     # the container by default).
