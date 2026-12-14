@@ -45,8 +45,9 @@ services:
     # seeds a minimal example glance.yml when none
     # exists yet, then execs the stock binary with the
     # stock arguments. It never overwrites an existing
-    # glance.yml. No user: override — the image runs as
-    # root as upstream ships it (no USER in the image).
+    # glance.yml. Runs as 1000:1000 (V1 remediation 2026-12-14:
+    # user: set explicitly above; the image ships with no USER,
+    # so it would run as root without the override).
     # No external database is needed: Glance is a single
     # binary configured from the one glance.yml file.
     # No login is configured by default and no account,
